@@ -1,4 +1,7 @@
-<img src="assets/ege.svg" width="100%" alt="Ege Ural — Full-stack development and machine learning · Bilkent University, Ankara, Türkiye">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ege-static.svg">
+  <img src="assets/ege.svg" width="100%" alt="Ege Ural — Full-stack development and machine learning · Bilkent University, Ankara, Türkiye">
+</picture>
 
 <p align="center">
   <a href="https://egeural.com/"><img src="assets/web.svg" width="112" alt="Website"></a>
