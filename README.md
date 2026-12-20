@@ -1,10 +1,20 @@
 # Hi, I'm Ege Ural 👋
 
-I'm a Computer Engineering student at **Bilkent University** in Ankara, Türkiye. I build web applications and tools for running machine learning experiments. I ranked **151st nationwide** in the quantitative track of Türkiye’s university entrance exam (YKS).
+I'm a Computer Engineering student at **Bilkent University** in Ankara, Türkiye. I build full-stack applications, from React interfaces to the database transactions and background jobs behind them. I ranked **151st nationwide** in the quantitative track of Türkiye’s university entrance exam (YKS).
 
 [Website](https://egeural.com/) · [LinkedIn](https://www.linkedin.com/in/ege-ural-ab84152b7/) · [Email](mailto:ege.ural@ug.bilkent.edu.tr)
 
-## What I've been working on
+## Selected projects
+
+### [Bus, rail and flight booking](https://github.com/ErenKerimoglu/CS-353_Project)
+
+What happens when 20 people try to book the last four seats? I wrote a concurrency test for our five-person team's booking system that sends all 20 requests together and checks for four distinct bookings and 16 conflicts.
+
+I also built the loyalty program in **React, Flask and PostgreSQL**. To keep two simultaneous bookings from spending the same points, I locked the customer's membership rows inside the booking transaction.
+
+### [AISC · Local AI coding workspace](https://github.com/egeural/AISC)
+
+I built a workspace where local AI agents can edit project files and pass work to one another. A separate compiler checks generated React components. Reviewers can inspect a patch, request changes or approve it without writing directly to their working directory.
 
 ### [Does orientation matter when classifying galaxies?](https://github.com/ErenKerimoglu/CS464_Project)
 
@@ -30,6 +40,7 @@ I led frontend development for [baarne.com](https://www.baarne.com/), building m
 
 | Project | What I built |
 | --- | --- |
+| ClipForge | A video pipeline that transcribes streams, ranks highlights and renders captioned vertical clips for human review. |
 | [R2R](https://github.com/CS319-26-SP/Team4) | I built authentication, email verification, password recovery and the user dashboard for our team’s lab paper review platform. |
 | [Running Analytics](https://github.com/egeural/MyRunningApp) | A Strava dashboard that lets me compare pace, heart rate and perceived effort across runs. |
 | [QuizClasher](https://github.com/egeural/quizclasher) | A multiplayer trivia game with private rooms and live rounds synchronized over WebSockets. |
