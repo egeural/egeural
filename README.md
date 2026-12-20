@@ -1,97 +1,45 @@
-# Hi there, I'm Ege Ural! 👋
+# Hi, I'm Ege Ural 👋
 
-Computer Science Student at Bilkent University 🎓 | Software Engineer 💻
+I'm a Computer Engineering student at **Bilkent University** in Ankara, Türkiye. I build web applications and tools for running machine learning experiments. I ranked **151st nationwide** in the quantitative track of Türkiye’s university entrance exam (YKS).
 
-<p align="left">
-  <a href="https://linkedin.com/in/ege-ural-ab84152b7" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt=" LinkedIn ">
-  </a>
-  <a href="https://egeural.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt=" Website ">
-  </a>
-  <a href="mailto:ege.ural@ug.bilkent.edu.tr">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt=" Email ">
-  </a>
-</p>
+[Website](https://egeural.com/) · [LinkedIn](https://www.linkedin.com/in/ege-ural-ab84152b7/) · [Email](mailto:ege.ural@ug.bilkent.edu.tr)
 
----
+## What I've been working on
 
-### 🚀 About Me
+### [Does orientation matter when classifying galaxies?](https://github.com/ErenKerimoglu/CS464_Project)
 
-I'm a passionate Computer Engineering student based in Ankara, Türkiye. I love building scalable web applications and exploring AI. When I'm not coding, you can find me running competitive races or playing basketball.
+If you rotate a photo of a galaxy, its shape stays the same. Does a classifier give it the same label?
 
-- 🔭 I'm currently working on an **AI Model Routing System**.
-- 🏆 Ranked **151st** nationwide in university entrance exams (YKS Quantitative).
+Our five-person team studied that question using **17,736 images** from Galaxy10 DECaLS. I led training infrastructure and evaluation. I built a [PyTorch trainer](https://github.com/ErenKerimoglu/CS464_Project/blob/main/galaxy/training/trainer.py) that can resume interrupted runs, set up Kaggle and Colab notebooks, and wrote [statistical tests](https://github.com/ErenKerimoglu/CS464_Project/blob/main/galaxy/analysis/stats_tests.py) for comparing models on the same images.
 
----
+One result stood out. For ViT-S/16, training with rotations and flips raised mean test macro-F1 from **0.784 to 0.861**. Averaging predictions over eight views at inference brought it to **0.866**. [See the comparison across models](https://github.com/ErenKerimoglu/CS464_Project/blob/main/results/tables/e1_table.md).
 
-### 💼 Experience
+## Experience
 
-**Software Engineering Intern @ BAARNE**
-*July 2025 -- September 2025 | Ankara, Türkiye*
+**Jotform · Frontend Engineering Intern**  
+June – August 2026
 
-- Led the frontend development of [baarne.com](https://www.baarne.com/) using **React** and **TypeScript**.
-- Managed frontend–backend integration for reliable data flow.
-- Translated design concepts into functional interfaces.
+I worked with a teammate on AI Workflow Studio. Users describe a goal in plain language, and a planner turns it into a graph of agents, routing rules and actions. I built the planning and execution logic, integrated services including Slack and Google Calendar, and built the React and TypeScript interface for inspecting workflow runs.
 
----
+**BAARNE · Software Engineering Intern**  
+July – September 2025
 
-### 🛠️ Projects
+I led frontend development for [baarne.com](https://www.baarne.com/), building most of the production interface in React and TypeScript and connecting it to the backend.
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Strava Performance Extension](https://github.com/egeural/MyRunningApp)** | Web extension analyzing activity data and generating personalized insights. | React, JavaScript |
-| **[QuizClasher](https://github.com/egeural/quizclasher)** | Real-time competitive quiz game with scalable frontend architecture. | Web Dev |
-| **[Java Game Application](https://github.com/ismetinan/CodeRacing)** | Fully object-oriented game (CodeRacing). | Java, JavaFX |
-| **[Digital Systems on FPGA](https://github.com/egeural/VGA-Game-of-Life-Project)** | Hardware design implementation (Game of Life). | SystemVerilog, Basys3 |
-| **AI Model Routing System** | Prompt-driven model selection and benchmarking framework (In Progress). | AI/ML |
+## More projects
 
----
+| Project | What I built |
+| --- | --- |
+| [R2R](https://github.com/CS319-26-SP/Team4) | I built authentication, email verification, password recovery and the user dashboard for our team’s lab paper review platform. |
+| [Running Analytics](https://github.com/egeural/MyRunningApp) | A Strava dashboard that lets me compare pace, heart rate and perceived effort across runs. |
+| [QuizClasher](https://github.com/egeural/quizclasher) | A multiplayer trivia game with private rooms and live rounds synchronized over WebSockets. |
+| [Museum Explorer](https://github.com/egeural/MuseumBlog) | A museum review site with city and country filters, ratings by criterion and a rich-text editor for admins. |
+| [Game of Life on FPGA](https://github.com/egeural/VGA-Game-of-Life-Project) | Two SystemVerilog implementations of Conway's Game of Life on a Basys 3 board, with an interactive VGA display. |
 
-### 💻 Technical Skills
+## Tools I use
 
-**Languages:**
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-%23007ACC.svg?style=flat&logo=verifier&logoColor=white)
+- **Web** — TypeScript, React, Node.js, PHP, FastAPI, Flask
+- **Data and ML** — Python, PyTorch, SQL, PostgreSQL
+- **Testing and development** — pytest, Playwright, Docker, Git
 
-**Web & Frameworks:**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-
-**Tools:**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=flat&logo=intellij-idea&logoColor=white)
-
----
-
-### 📚 Education
-
-**Bilkent University** (2023 -- Present)
-*BSc in Computer Engineering*
-
----
-
-### 🌐 Languages
-
-- 🇹🇷 **Turkish:** Native
-- 🇬🇧 **English:** C1
-- 🇩🇪 **German:** A2
-- 🇪🇸 **Spanish:** Beginner
-
----
-
-### ⚡ Interests
-
-🏃 Competitive Running (5K–20K) | 🏀 Basketball | 🎾 Tennis | ✈️ Travel
-
----
-
-
+Away from the keyboard, I run races, play basketball and tennis, and travel.
